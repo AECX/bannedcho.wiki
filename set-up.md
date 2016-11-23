@@ -1,9 +1,9 @@
 ## Getting started
 ### Recommends:
-  We recommend using debian8 (or newer)\n
-  We recommend using apache2 (especially because you can install it with debian installation)
-  We recommend using phpmyadmin (just because you'll need to work with databases and this is way easier)
-  We recommend using Bannedcho (Because we guarantee fast support and open source for lifetime!)
+  We recommend using debian8 (or newer)<br>
+  We recommend using apache2 (especially because you can install it with debian installation)<br>
+  We recommend using phpmyadmin (just because you'll need to work with databases and this is way easier)<br>
+  We recommend using Bannedcho (Because we guarantee fast support and open source for lifetime!)<br>
 
 ### Setting Up:
   Download this git as .zip and extract it to "/var/www/".
