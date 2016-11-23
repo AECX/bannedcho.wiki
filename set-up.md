@@ -75,14 +75,14 @@ Then use "service apache2 reload" or "/etc/init.d/apache2 reload".<br>
     change your "config.php" values!)<br>
 
 #### Other configurations
-     Go to "bannedcho/config/" and configure "config.ini" with your favourite text editor<br>
-     Go to "bannedcho/if.ppy.sh/" and configure "osuwebserver.py"<br>
-     Go to "http://[YourServerName].domain/phpmyadmin" (if installed) and create a new database with the<br>
-     name as in "config.php" and "config.ini"<br>
-     <br>
-     Go to "bannedcho/" and run "php ci-system/migrate.php" to make your database ready to go.<br>
-     Go back to "bannedcho/config/" and use "ln -s ../a.ppy.sh/avatars/ avatars"<br>
-     This is necessary if you want to start the servers with my shell script!<br>
+  Go to "bannedcho/config/" and configure "config.ini" with your favourite text editor<br>
+  Go to "bannedcho/if.ppy.sh/" and configure "osuwebserver.py"<br>
+  Go to "http://[YourServerName].domain/phpmyadmin" (if installed) and create a new database with the<br>
+  name as in "config.php" and "config.ini"<br>
+  <br>
+  Go to "bannedcho/" and run "php ci-system/migrate.php" to make your database ready to go.<br>
+  Go back to "bannedcho/config/" and use "ln -s ../a.ppy.sh/avatars/ avatars"<br>
+  This is necessary if you want to start the servers with my shell script!<br>
 # Start the servers!
   I created you "start_all_servers.sh" in "bannedcho/config" enter it and use<br>
   *"./start_all_servers.sh"* (or just "[pathToBannedcho]/config/start_all_servers.sh")<br>
