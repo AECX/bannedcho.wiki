@@ -53,3 +53,21 @@
 >   ProxyPass "/" "http://127.0.0.1:5000/"<br>
 >   ProxyPassReverse "/" "http://127.0.0.1:5000/"<br>
 > < /VirtualHost><br>
+
+<br>
+Use "a2ensite [filename]" for each of these files (osu.ppy.sh.conf, a.ppy.sh.conf, c.ppy.sh.conf, if.ppy.sh.conf)<br>
+
+Then use "service apache2 reload" or "/etc/init.d/apache2 reload".<br>
+<b>You are good to go now!</b><br>
+
+#### PHP/website configuration
+  There are two ways of configure the website.<br>
+  The easy one and the awkward one.<br>
+  Awkward:<br>
+    Go to "/bannedcho/osu.ppy.sh/inc" and copy "config.sample.php" as "config.php"<br>
+    Edit it and voila.<br>
+  The easy way:<br>
+    Visit osu.ppy.sh or [YourServerName].domain (don't forget to update your local hosts file)<br>
+    And my 'VERY ADVANCED ULTRA SPECIAL EXTRA LIMITED SETUP' will be shown because there is no config.php 
+    yet<br>
+    Follow it's instructions<br>
