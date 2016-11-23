@@ -34,6 +34,8 @@
 > < VirtualHost *:80><br>
 >   ServerName osu.ppy.sh<br>
 >   ServerAlias osu.bannedcho.ml<br>
->   ProxyPass "/" "http://127.0.0.1:4999/"
->   ProxyPassReverse "/" "http://127.0.0.1:4999/"
-> < /VirtualHost>
+>   ProxyPass "/" "http://127.0.0.1:4999/"<br>
+>   ProxyPassReverse "/" "http://127.0.0.1:4999/"<br>
+> < /VirtualHost><br>
+
+  Here is an example for c.ppy.sh.<b>conf</b><br>
