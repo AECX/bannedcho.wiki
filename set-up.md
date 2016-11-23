@@ -6,24 +6,24 @@
   We recommend using Bannedcho (Because we guarantee fast support and open source for lifetime!)<br>
 
 ### Setting Up:
-  Download this git as .zip and extract it to "/var/www/".
-  Now enter "/var/www" and rename "bannedcho-master" to [YourServerName]
-  using "mv bannedcho-master [YourServerName]".
+  Download this git as .zip and extract it to "/var/www/".<br>
+  Now enter "/var/www" and rename "bannedcho-master" to [YourServerName]<br>
+  using "mv bannedcho-master [YourServerName]".<br>
   
-  From now on "/bannedcho/" is equal to [YourServerName]
+  From now on "/bannedcho/" is equal to [YourServerName]<br>
   
-  Then change the rights of "/Bannedcho/"
-  using "chmod -R 777 /var/www/Bannedcho/".
-  This makes sure php etc. are allowed to write data (such as config.php or avatars [...]).
+  Then change the rights of "/Bannedcho/"<br>
+  using "chmod -R 777 /var/www/Bannedcho/".<br>
+  This makes sure php etc. are allowed to write data (such as config.php or avatars [...]).<br>
   
-  Enter "/bannedcho" and use "./requirements.sh" to install (hopefully) everything nssecary
-  in order to use bannedcho.
+  Enter "/bannedcho" and use "./requirements.sh" to install (hopefully) everything nssecary<br>
+  in order to use bannedcho.<br>
   
 #### Apache2 configuration
-  Go to "/etc/apache2/sites-available"
-  Then create a file called "osu.ppy.sh*.conf*".
-  Here is a sample for osu.ppy.sh.conf
-> <VirtualHost *:80>
->   ServerName osu.ppy.sh
->   ServerAlias osu.bannedcho.ml
-> </virtualServer>
+  Go to "/etc/apache2/sites-available"<br>
+  Then create a file called "osu.ppy.sh*.conf*".<br>
+  Here is a sample for osu.ppy.sh.conf<br>
+> <VirtualHost *:80><br>
+>   ServerName osu.ppy.sh<br>
+>   ServerAlias osu.bannedcho.ml<br>
+> </virtualServer><br>
