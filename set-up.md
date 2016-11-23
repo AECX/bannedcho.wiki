@@ -23,7 +23,7 @@
   Go to "/etc/apache2/sites-available"<br>
   Then create a file called "osu.ppy.sh*.conf*".<br>
   Here is a sample for osu.ppy.sh.conf<br>
-> <VirtualHost *:80><br>
+> < VirtualHost *:80><br>
 >   ServerName osu.ppy.sh<br>
 >   ServerAlias osu.bannedcho.ml<br>
-> </virtualServer><br>
+> </ virtualServer><br>
