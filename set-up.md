@@ -74,8 +74,8 @@ Then use "service apache2 reload" or "/etc/init.d/apache2 reload".<br>
     (And remember to delete or uncomment the content of "/osu.ppy.sh/inc/setup.php" because everybody could 
     change your "config.php" values!)<br>
 
-#### Other configuration(s)
-     Go to "bannedcho/config/" and configure "config.ini" with your favourite text editor <br>
+#### Other configurations
+     Go to "bannedcho/config/" and configure "config.ini" with your favourite text editor<br>
      Go to "bannedcho/if.ppy.sh/" and configure "osuwebserver.py"<br>
      Go to "http://[YourServerName].domain/phpmyadmin" (if installed) and create a new database with the<br>
      name as in "config.php" and "config.ini"<br>
