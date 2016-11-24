@@ -90,6 +90,6 @@ Then use "service apache2 reload" or "/etc/init.d/apache2 reload".<br>
    If you used "start_stop_servers.sh" the order of "ps -e | grep python" will be:<br>
    [ID0] Bancho<br>
    [ID1] Avatar<br>
-   [ID2] Interface)<br>
+   [ID2] Interface<br>
 
 # Thank you for choosing Bannedcho!
