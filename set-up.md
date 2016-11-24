@@ -12,11 +12,10 @@
   
   From now on "bannedcho" is equal to [YourServerName]<br>
   
-  Then change the rights of "/Bannedcho/"<br>
-  using "chmod -R 777 /var/www/Bannedcho/".<br>
-  This makes sure php etc. are allowed to write data (such as config.php or avatars [...]).<br>
+  Now enter "/bannedcho" and type<br><b>"chmod 777 setup.sh"</b><br>
+  Make sure you are root and type<br><b>"./setup.sh"</b>(Ubuntu: "sudo setup.sh")<br>
   
-  Enter "/bannedcho" and use "./requirements.sh" to install (hopefully) everything nssecary<br>
+  Enter "/bannedcho" and use "./setup.sh" to install (hopefully) everything nssecary<br>
   in order to use bannedcho.<br>
   
 #### Apache2 configuration
