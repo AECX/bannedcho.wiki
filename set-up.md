@@ -26,8 +26,8 @@
 >   ServerName osu.ppy.sh<br>
 >   ServerAlias osu.bannedcho.ml<br>
 >   DocumentRoot /var/www/Bannedcho<br>
->   DirectoryIndex /var/www/Bannedcho<br>
-> </ virtualServer><br>
+>   DirectoryIndex index.php<br>
+> </ virtualHost><br>
 
   Here is an example for a.ppy.sh.<b>conf</b><br>
 > < VirtualHost *:80><br>
