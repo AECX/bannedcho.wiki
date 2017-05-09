@@ -87,7 +87,7 @@ Then use "service apache2 reload" or "/etc/init.d/apache2 reload".<br>
   *"./start_all_servers.sh"* (or just "[pathToBannedcho]/config/start_all_servers.sh")<br>
   And your Bannedcho server is ready!<br>
   (To see if bannedcho is up use "ps -e | grep python" and stop it with "kill [id] [id2] [id3] [..,]"
-   If you used "start_stop_servers.sh" the order of "ps -e | grep python" will be:<br>
+   If you used "start_all_servers.sh" the order of "ps -e | grep python" will be:<br>
    [ID0] Bancho<br>
    [ID1] Avatar<br>
    [ID2] Interface<br>
