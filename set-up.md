@@ -22,35 +22,35 @@
   Go to "/etc/apache2/sites-available"<br>
   Then create a file called "osu.ppy.sh*.conf*".<br>
   Here is an example for osu.ppy.sh.<b>conf</b><br>
-> <VirtualHost *:80><br>
->   ServerName osu.ppy.sh<br>
->   ServerAlias osu.bannedcho.ml<br>
->   DocumentRoot /var/www/Bannedcho<br>
->   DirectoryIndex index.php<br>
-> </virtualHost><br>
+`<VirtualHost *:80>
+   ServerName osu.ppy.sh
+   ServerAlias osu.bannedcho.ml
+   DocumentRoot /var/www/Bannedcho
+   DirectoryIndex index.php
+</virtualHost>`
 
   Here is an example for a.ppy.sh.<b>conf</b><br>
-`<VirtualHost *:80><br>
-   ServerName osu.ppy.sh<br>
-   ServerAlias osu.bannedcho.ml<br>
-   ProxyPass "/" "http://127.0.0.1:4999/"<br>
-   ProxyPassReverse "/" "http://127.0.0.1:4999/"<br>
+`<VirtualHost *:80>
+   ServerName osu.ppy.sh
+   ServerAlias osu.bannedcho.ml
+   ProxyPass "/" "http://127.0.0.1:4999/"
+   ProxyPassReverse "/" "http://127.0.0.1:4999/"
 </VirtualHost>`
 
   Here is an example for c.ppy.sh.<b>conf</b><br>
-`<VirtualHost *:80><br>
-   ServerName c.ppy.sh<br>
-   ServerAlias c1.ppy.sh c.bannedcho.ml<br>
-   ProxyPass "/" "http://127.0.0.1:5001/"<br>
-   ProxyPassReverse "/" "http://127.0.0.1:5001/"<br>
+`<VirtualHost *:80>
+   ServerName c.ppy.sh
+   ServerAlias c1.ppy.sh c.bannedcho.ml
+   ProxyPass "/" "http://127.0.0.1:5001/"
+   ProxyPassReverse "/" "http://127.0.0.1:5001/"
 </VirtualHost>`
 
   Here is an example for if.ppy.sh.<b>conf</b><br>
-`<VirtualHost *:80><br>
-   ServerName if.ppy.sh<br>
-   ServerAlias if.bannedcho.ml<br>
-   ProxyPass "/" "http://127.0.0.1:5000/"<br>
-   ProxyPassReverse "/" "http://127.0.0.1:5000/"<br>
+`<VirtualHost *:80>
+   ServerName if.ppy.sh
+   ServerAlias if.bannedcho.ml
+   ProxyPass "/" "http://127.0.0.1:5000/"
+   ProxyPassReverse "/" "http://127.0.0.1:5000/"
 </VirtualHost>`
 
 <br>
