@@ -22,36 +22,36 @@
   Go to "/etc/apache2/sites-available"<br>
   Then create a file called "osu.ppy.sh*.conf*".<br>
   Here is an example for osu.ppy.sh.<b>conf</b><br>
-> < VirtualHost *:80><br>
+> <VirtualHost *:80><br>
 >   ServerName osu.ppy.sh<br>
 >   ServerAlias osu.bannedcho.ml<br>
 >   DocumentRoot /var/www/Bannedcho<br>
 >   DirectoryIndex index.php<br>
-> </ virtualHost><br>
+> </virtualHost><br>
 
   Here is an example for a.ppy.sh.<b>conf</b><br>
-> < VirtualHost *:80><br>
+> <VirtualHost *:80><br>
 >   ServerName osu.ppy.sh<br>
 >   ServerAlias osu.bannedcho.ml<br>
 >   ProxyPass "/" "http://127.0.0.1:4999/"<br>
 >   ProxyPassReverse "/" "http://127.0.0.1:4999/"<br>
-> < /VirtualHost><br>
+> </VirtualHost><br>
 
   Here is an example for c.ppy.sh.<b>conf</b><br>
-> < VirtualHost *:80><br>
+> <VirtualHost *:80><br>
 >   ServerName c.ppy.sh<br>
 >   ServerAlias c1.ppy.sh c.bannedcho.ml<br>
 >   ProxyPass "/" "http://127.0.0.1:5001/"<br>
 >   ProxyPassReverse "/" "http://127.0.0.1:5001/"<br>
-> < /VirtualHost>
+> </VirtualHost>
 
   Here is an example for if.ppy.sh.<b>conf</b><br>
-> < VirtualHost *:80><br>
+> <VirtualHost *:80><br>
 >   ServerName if.ppy.sh<br>
 >   ServerAlias if.bannedcho.ml<br>
 >   ProxyPass "/" "http://127.0.0.1:5000/"<br>
 >   ProxyPassReverse "/" "http://127.0.0.1:5000/"<br>
-> < /VirtualHost><br>
+> </VirtualHost><br>
 
 <br>
 Use "a2ensite [filename]" for each of these files (osu.ppy.sh.conf, a.ppy.sh.conf, c.ppy.sh.conf, if.ppy.sh.conf)<br>
